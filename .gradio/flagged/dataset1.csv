@@ -1,0 +1,2 @@
+Upload Banana Leaf Image,Predictions,timestamp
+.gradio\flagged\Upload Banana Leaf Image\a0d5acd588f7ce428491\banana-leaves-on-white-background.webp,"{""label"": ""Healthy"", ""confidences"": [{""label"": ""Healthy"", ""confidence"": 0.7259936332702637}, {""label"": ""Pestaliopsis"", ""confidence"": 0.1473006159067154}, {""label"": ""Sigatoka"", ""confidence"": 0.11200515925884247}]}",2026-04-25 11:30:18.572982
